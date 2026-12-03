@@ -25,4 +25,4 @@ App Store: https://apps.apple.com/app/suiren-koi-pond-habit-tracker/id6826411943
 - **Screenshots:** `img/shots/` holds the framed App Store screenshots, 600 px wide JPEGs. `img/hero.jpg` is the App Store header creative and `img/og.jpg` the link preview image.
 - **App Store badge:** `img/app-store-badge.svg` is Apple's official black "Download on the App Store" badge, from Apple's marketing guidelines. Don't edit or recolor it, keep it at least 40 px tall, and leave a quarter of its height clear around it.
 
-Need help with the app? Email suiren-app@gmail.com or [open an issue](https://github.com/suiren-app/suiren-app/issues/new).
+Need help with the app? Email suirenapp@gmail.com or [open an issue](https://github.com/suiren-app/suiren-app/issues/new).
