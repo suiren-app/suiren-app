@@ -24,11 +24,12 @@ Front matter (between the --- lines at the top of a post):
   image_alt    optional, describes the image
   updated      optional, YYYY-MM-DD when you change a live post
   draft        optional, "true" keeps the post off the site
+               (python3 tools/blog.py --drafts builds drafts too, for a local preview only: don't commit that)
 
 A section headed "## Questions people ask" with "### Question?" lines and short
 answers becomes FAQ structured data, which can show up right in Google results.
 
-Markdown supported: ## and ### headings, paragraphs, - and 1. lists, > quotes,
+Markdown supported: ## and ### headings, | tables |, paragraphs, - and 1. lists, > quotes,
 **bold**, *italic*, [links](url), ![images](src), and a line with only --- for a divider.
 Raw HTML lines (starting with <) pass through untouched.
 """
@@ -81,9 +82,27 @@ def markdown(src):
             out.append("<blockquote><p>" + inline(" ".join(quote)) + "</p></blockquote>")
             quote = []
 
+    table = []
+
+    def flush_table():
+        nonlocal table
+        rows = [[c.strip() for c in r.strip().strip("|").split("|")] for r in table
+                if not re.fullmatch(r"\|?[\s:|-]+\|?", r.strip())]
+        table = []
+        if not rows:
+            return
+        head, body = rows[0], rows[1:]
+        out.append('<div class="table-wrap"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in head)
+                   + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in body)
+                   + "</tbody></table></div>")
+
     for raw in src.splitlines():
         line = raw.rstrip()
         s = line.strip()
+        if s.startswith("|"):
+            flush(); table.append(s); continue
+        if table:
+            flush_table()
         if not s:
             flush(); continue
         m = re.match(r"^(#{2,3})\s+(.*)$", s)
@@ -114,6 +133,8 @@ def markdown(src):
             flush()
         para.append(s)
     flush()
+    if table:
+        flush_table()
     return "\n".join(out)
 
 
@@ -364,16 +385,22 @@ def write(rel, text):
 
 
 def main():
+    with_drafts = "--drafts" in sys.argv
     posts = []
     for name in sorted(os.listdir(POSTS_DIR)):
         if name.endswith(".md") and not name.startswith("_"):
             p = read_post(os.path.join(POSTS_DIR, name))
-            if p.get("draft", "").lower() != "true":
+            if with_drafts or p.get("draft", "").lower() != "true":
                 posts.append(p)
     slugs = [p["slug"] for p in posts]
     if len(slugs) != len(set(slugs)):
         sys.exit("two posts share a slug")
     posts.sort(key=lambda p: p["date"], reverse=True)
+    live = set(slugs)
+    for p in posts:
+        for target in re.findall(r"\]\(/blog/([a-z0-9-]+)/?\)", p["body"]):
+            if target not in live:
+                print(f"note: {p['slug']} links to /blog/{target}/, which isn't published yet")
     for p in posts:
         write(f"blog/{p['slug']}/index.html", post_page(p, [o for o in posts if o is not p]))
     write("blog/index.html", index_page(posts))

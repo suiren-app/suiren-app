@@ -156,3 +156,8 @@ footer.site .legal { font-size: 12px; margin-top: 4px; }
 .more { margin-top: 48px; }
 .more > h2 { margin-bottom: 4px; }
 @media (max-width: 520px) { .post h1 { font-size: 31px; } .post-body { font-size: 17px; } }
+.table-wrap { overflow-x: auto; margin: 24px 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.post-body table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.5; }
+.post-body th, .post-body td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.post-body th { font-family: "Shippori Mincho", Georgia, serif; font-size: 16px; }
+.post-body tr:last-child td { border-bottom: 0; }
