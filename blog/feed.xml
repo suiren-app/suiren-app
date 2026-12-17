@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>The Suiren blog</title>
+  <link>https://suirenapp.com/blog/</link>
+  <atom:link href="https://suirenapp.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Stories from the pond, from the maker of Suiren: Koi Pond Habit Tracker.</description>
+  <language>en-us</language>
+  <item>
+    <title>Welcome to the pond! Why Suiren turns your habits into koi</title>
+    <link>https://suirenapp.com/blog/welcome-to-the-pond/</link>
+    <guid>https://suirenapp.com/blog/welcome-to-the-pond/</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Hello from Suiren! Here&#x27;s why every habit you keep hatches its own koi, what makes the pond so gentle on missed days, and what&#x27;s coming to this blog.</description>
+  </item>
+</channel>
+</rss>

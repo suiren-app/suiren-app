@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /blog/posts/
+Disallow: /tools/
+
+Sitemap: https://suirenapp.com/sitemap.xml
