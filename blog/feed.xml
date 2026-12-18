@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>The Suiren blog</title>
+  <link>https://suirenapp.com/blog/</link>
+  <atom:link href="https://suirenapp.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Stories from the pond, from the maker of Suiren: Koi Pond Habit Tracker.</description>
+  <language>en-us</language>
+  <item>
+    <title>New Year&#x27;s resolutions that actually last? Start with one tiny habit!</title>
+    <link>https://suirenapp.com/blog/new-years-resolutions-tiny-habit/</link>
+    <guid>https://suirenapp.com/blog/new-years-resolutions-tiny-habit/</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Big resolutions fade fast. Here&#x27;s what research says about the ones that stick, and how one tiny daily habit can carry you all the way through 2027!</description>
+  </item>
+</channel>
+</rss>
