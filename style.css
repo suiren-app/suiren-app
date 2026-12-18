@@ -125,12 +125,18 @@ footer.site .legal { font-size: 12px; margin-top: 4px; }
 }
 
 /* Blog */
-.post-card { border-top: 1px solid var(--line); padding: 22px 0 6px; }
-.post-card h2, .post-card h3 { margin: 2px 0 6px; font-size: 24px; line-height: 1.3; }
-.post-card h3 { font-size: 20px; }
+.post-list { display: grid; gap: 16px; margin: 8px 0 0; }
+.post-card { position: relative; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 14px; padding: 20px 22px 18px; transition: border-color .2s, transform .2s, box-shadow .2s; }
+.post-card:hover { border-color: var(--persimmon); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(43, 38, 32, 0.10); }
+.post-card:focus-within { outline: 2px solid var(--persimmon); outline-offset: 2px; }
+.post-card h2, .post-card h3 { margin: 4px 0 6px; font-size: 23px; line-height: 1.3; }
+.post-card h3 { font-size: 19px; }
 .post-card h2 a, .post-card h3 a { color: var(--ink); text-decoration: none; }
-.post-card h2 a:hover, .post-card h3 a:hover { color: var(--persimmon); }
-.post-card p { margin: 0 0 12px; color: var(--muted); }
+.post-card h2 a::after, .post-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.post-card:hover h2 a, .post-card:hover h3 a { color: var(--persimmon); }
+.post-card p { margin: 0; color: var(--muted); }
+.post-card .more-link { margin-top: 10px; font-size: 15px; font-weight: 700; color: var(--persimmon); }
+@media (prefers-reduced-motion: reduce) { .post-card { transition: none; } .post-card:hover { transform: none; } }
 .post-card .meta, .post .meta { font-size: 14px; color: var(--muted); margin: 0; letter-spacing: 0.01em; }
 .crumbs { margin: 0 0 18px; font-size: 15px; }
 .crumbs a { text-decoration: none; }

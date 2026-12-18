@@ -271,6 +271,7 @@ def card(p, level="h2"):
             f'      <p class="meta"><time datetime="{p["date"]}">{nice(p["day"])}</time> · {minutes(p["body"])} min read</p>\n'
             f'      <{level}><a href="/blog/{p["slug"]}/">{esc(p["title"])}</a></{level}>\n'
             f'      <p>{esc(p["description"])}</p>\n'
+            f'      <p class="more-link" aria-hidden="true">Read the post →</p>\n'
             f'    </article>\n')
 
 
@@ -316,7 +317,7 @@ def post_page(p, others):
     out += CTA
     if others:
         out += '    <section class="more">\n      <h2>More from the pond</h2>\n'
-        out += "".join(card(o, "h3") for o in others[:3])
+        out += '      <div class="post-list">\n' + "".join(card(o, "h3") for o in others[:3]) + "      </div>\n"
         out += '      <p><a href="/blog/">See every post →</a></p>\n    </section>\n'
     return out + FOOT
 
@@ -334,7 +335,7 @@ def index_page(posts):
     out += "    <h1>The Suiren blog</h1>\n"
     out += ('    <p class="lede">Stories from the pond! Habit tips, koi facts, cozy routines, '
             'and peeks behind the scenes of Suiren.</p>\n')
-    out += "".join(card(p) for p in posts) if posts else "    <p>The first post is on its way!</p>\n"
+    out += ('    <div class="post-list">\n' + "".join(card(p) for p in posts) + "    </div>\n") if posts else "    <p>The first post is on its way!</p>\n"
     out += CTA
     return out + FOOT
 
@@ -403,6 +404,13 @@ def main():
                 print(f"note: {p['slug']} links to /blog/{target}/, which isn't published yet")
     for p in posts:
         write(f"blog/{p['slug']}/index.html", post_page(p, [o for o in posts if o is not p]))
+    blog_dir = os.path.join(ROOT, "blog")
+    for name in os.listdir(blog_dir):
+        page = os.path.join(blog_dir, name, "index.html")
+        if name != "posts" and name not in live and os.path.isfile(page):
+            os.remove(page)
+            os.rmdir(os.path.join(blog_dir, name))
+            print("removed", f"blog/{name}/ (no longer published)")
     write("blog/index.html", index_page(posts))
     write("blog/feed.xml", rss(posts))
     write("sitemap.xml", sitemap(posts))
