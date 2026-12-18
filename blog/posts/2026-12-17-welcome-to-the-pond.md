@@ -3,7 +3,6 @@ title: Welcome to the pond! Why Suiren turns your habits into koi
 description: Hello from Suiren! Here's why every habit you keep hatches its own koi, what makes the pond so gentle on missed days, and what's coming to this blog.
 date: 2026-12-17
 slug: welcome-to-the-pond
-draft: true
 ---
 Hi, and welcome to the Suiren blog! I'm Marcin, and I make Suiren, the habit tracker where every habit you keep grows a koi in your very own pond. This is where I'll share habit tips, koi stories, cozy routines and peeks behind the scenes. Grab a cup of tea and come sit by the water for a minute!
 
