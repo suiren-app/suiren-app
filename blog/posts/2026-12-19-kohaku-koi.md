@@ -3,6 +3,8 @@ title: "Kohaku koi: colors, meaning and patterns of the classic red-and-white ko
 description: Kohaku is the classic red-and-white koi! Here's what its colors mean, how to spot a beautiful one, the pattern names koi lovers use, and its story from Niigata.
 date: 2026-12-19
 slug: kohaku-koi
+image: /img/blog/kohaku-koi.jpg
+image_alt: A red-and-white kohaku koi and a little tancho koi swimming among lily pads, in Suiren's art style
 ---
 If you picture a koi in your head, there's a good chance you're picturing a **kohaku**: a snow-white fish with bold red patches, gliding slowly under a lily pad. It's the classic koi, the one many koi lovers start with, and the one many say they always come back to.
 
