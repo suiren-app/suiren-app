@@ -53,7 +53,7 @@ Habitica turns your to-do list into a classic role-playing game. Finish tasks to
 
 **Price:** free, with an optional subscription.
 
-**Best for:** gamers who love stats and some friendly pressure.
+**Best for:** gamers who love stats and some friendly pressure. If you want the fun without the combat, see [Habitica alternatives](/blog/habitica-alternatives/).
 
 ## 4. Forest: grow trees while you focus
 
