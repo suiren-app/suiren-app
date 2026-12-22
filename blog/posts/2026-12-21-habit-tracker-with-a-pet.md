@@ -43,7 +43,7 @@ Finch gives you a little bird who goes on adventures powered by the goals you co
 
 **Price:** free, with a Finch Plus subscription for extra features.
 
-**Best for:** people who want a gentle self-care companion more than a habit tracker.
+**Best for:** people who want a gentle self-care companion more than a habit tracker. Curious how it compares? Read [Suiren vs Finch](/blog/suiren-vs-finch/).
 
 ## 3. Habitica: your habits as an RPG
 
