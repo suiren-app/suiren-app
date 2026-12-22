@@ -1,6 +1,6 @@
 ---
 title: 6 cozy habit trackers with a pet (and what happens when you miss a day)
-description: Habit trackers with a pet, a plant or a pond make sticking to habits way more fun! We compare six cozy picks, what each costs, and how kind each one is on a missed day.
+description: Habit trackers with a pet, a plant or a pond make sticking to habits way more fun! We compare six cozy picks, what you look after, and how kind each one is on a missed day.
 date: 2026-12-21
 slug: habit-tracker-with-a-pet
 image: /img/blog/habit-tracker-pet.jpg
@@ -10,7 +10,7 @@ Checklists are useful, but let's be honest: it's way more fun to look after *som
 
 There are lots of these apps now, and they feel really different from each other, especially on the days you miss. So here's a friendly guide to six cozy picks: what you look after, how your habits connect to it, and what happens when life gets in the way.
 
-*Details checked in December 2026. Apps change often, so check each App Store page for the latest prices.*
+*Details as of December 2026. Apps change often, so check each App Store page for the latest prices.*
 
 ## The quick comparison
 
@@ -20,7 +20,7 @@ There are lots of these apps now, and they feel really different from each other
 | Finch | A little bird that goes on adventures | No punishment | iPhone, Android |
 | Habitica | A pixel RPG hero | Your hero takes damage | iPhone, Android, web |
 | Forest | Trees, for focus sessions | Leave the app mid-session and the tree withers | iPhone, Android |
-| Habit Rabbit | A bunny and its house | Can cost your bunny progress | iPhone |
+| Habit Rabbit | A bunny and its house | Depends on the app | iPhone |
 | Plant Nanny | A plant that drinks when you do | The plant wilts without water | iPhone, Android |
 
 ## 1. Suiren: a koi for every habit
@@ -39,7 +39,7 @@ There are lots of these apps now, and they feel really different from each other
 
 Finch gives you a little bird who goes on adventures powered by the goals you complete. It leans into self-care, with reflections, breathing exercises and mood check-ins, and your bird comes back with stories to share.
 
-**On a missed day:** Finch doesn't punish you. Your bird simply has less energy for its adventure.
+**On a missed day:** Finch doesn't punish you.
 
 **Price:** free, with a Finch Plus subscription for extra features.
 
@@ -67,11 +67,7 @@ Forest is more of a focus app than a habit tracker. Start a session and a seed i
 
 ## 5. Habit Rabbit: a bunny and its cozy house
 
-In Habit Rabbit, finishing your habits keeps your bunny happy and its house tidy and colorful. You earn carrots to decorate and dress up your rabbit.
-
-**On a missed day:** skipping habits can cost your bunny progress, so it's a bit stricter.
-
-**Price:** free, with in-app purchases.
+In Habit Rabbit, your habits are tied to a bunny and its house, which you can decorate.
 
 **Best for:** people who love decorating and a cute companion.
 
@@ -105,4 +101,4 @@ It depends on the app. Finch doesn't punish missed days, and in Suiren you can c
 
 ### Are habit trackers with a pet free?
 
-Most are free to start. Suiren is free with 3 habits, and Finch, Habitica and Habit Rabbit are free with optional purchases. Forest is a one-time purchase on iPhone.
+Most are free to start. Suiren is free with 3 habits, and Finch and Habitica are free with optional purchases. Forest is a one-time purchase on iPhone.
