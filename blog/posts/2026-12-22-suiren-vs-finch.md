@@ -23,11 +23,11 @@ We'll be upfront: we make Suiren, so we're a little biased. But we really do thi
 | How it grows | Each koi grows from fry to elder as you keep its habit | Your bird goes on adventures powered by your goals |
 | Missed days | You choose per koi: Peaceful, Normal or Hardcore | No punishment |
 | Self-care extras | Mood check-ins, journal, meditation, focus timer | Reflections, breathing, mood check-ins and more |
-| Friends | Build a friendship pagoda together (pond visits coming!) | Friends and gentle encouragement |
+| Friends | Build a friendship pagoda together (pond visits coming!) | Add friends |
 | Platforms | iPhone | iPhone, Android |
-| Price | Free with 3 habits; Suiren+ for up to 15 | Free; Finch Plus for extras |
+| Price | Free with 3 habits; Suiren+ for up to 15 | Free; optional Finch Plus |
 
-*Details checked in December 2026; apps change over time.*
+*Details as of December 2026; apps change over time.*
 
 ## The pet: one bird, or a whole pond
 
@@ -47,7 +47,7 @@ In **Suiren**, the XP you earn builds a whole garden around the water: wooden br
 
 This is where the two apps really differ.
 
-**Finch** is built around kindness. A missed day doesn't hurt your bird. It just has a little less energy for its next adventure.
+**Finch** is built around kindness. A missed day doesn't hurt your bird.
 
 **Suiren** lets you choose, separately for each koi:
 
@@ -65,7 +65,7 @@ So if a gentle app is what you want, both have you covered. If you'd like a *lit
 
 ## Friends
 
-**Finch** lets you add friends and send gentle encouragement.
+**Finch** lets you add friends in the app.
 
 In **Suiren**, invite a friend and you build a **friendship pagoda** together, one level at a time. You can also share pond cards of your milestones.
 
@@ -73,7 +73,7 @@ And there's more on the way! We're working on bigger ways to share Suiren with f
 
 ## Platforms and price
 
-**Finch** runs on iPhone and Android. It's free, with a Finch Plus subscription that adds more activities and customization.
+**Finch** runs on iPhone and Android. It's free, with an optional Finch Plus subscription.
 
 **Suiren** is on iPhone. It's free with 3 habits, each with its own koi, and Suiren+ gives you up to 15 koi. The yearly plan starts with a free week.
 
