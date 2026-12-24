@@ -12,6 +12,7 @@ The public website for **Suiren: Koi Pond Habit Tracker**, an iPhone app. It's s
 | Support | https://suirenapp.com/support/ |
 | Terms of Use | https://suirenapp.com/terms/ |
 | Discord (forwards to the invite) | https://suirenapp.com/discord/ |
+| Reddit (forwards to r/SuirenApp) | https://suirenapp.com/reddit/ |
 | Friend invite | https://suirenapp.com/invite/?c=CODE |
 
 The App Store listing and the app link to these URLs, so keep the paths stable.
