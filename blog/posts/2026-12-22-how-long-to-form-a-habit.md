@@ -55,7 +55,7 @@ Seeing your progress builds momentum, and it makes the long middle stretch feel 
 
 ### Be kind on missed days
 
-Shame makes people quit. Kindness makes them come back. If you miss a day, just do it again tomorrow.
+Shame makes people quit. Kindness makes them come back. If you miss a day, just do it again tomorrow. (We wrote a whole post on this: [Missed a day? Here's why it doesn't ruin your habit](/blog/missed-a-day-habit/).)
 
 ![Your koi grows from fry to elder in Suiren](/img/shots/02-koi.jpg)
 
