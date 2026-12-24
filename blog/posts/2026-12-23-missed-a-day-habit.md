@@ -1,7 +1,7 @@
 ---
 title: "Missed a day? Here's why it doesn't ruin your habit"
 description: Broke your streak and feeling bad about it? Take a breath! Here's why one missed day doesn't undo your progress, and a gentle plan for getting back on track tomorrow.
-date: 2026-12-24
+date: 2026-12-23
 slug: missed-a-day-habit
 image: /img/blog/missed-a-day-habit.jpg
 image_alt: Suiren's pond sitter tanuki in a straw hat, sipping tea on a grassy bank under a cherry tree while koi swim in the pond
