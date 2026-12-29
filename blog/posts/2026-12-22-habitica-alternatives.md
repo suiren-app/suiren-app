@@ -27,7 +27,7 @@ If any of those ring true, here are five options to look at.
 
 **Why it's calmer:** you choose how strict each koi is. Peaceful mode means missed days never cost anything at all. There's a pond sitter for trips, plus a calm meditation mode and a focus timer.
 
-**What it costs:** free with 3 habits. Suiren+ gives you up to 15, and the yearly plan starts with a free week.
+**What it costs:** free with 3 habits. Suiren+ gives you up to 15, and the yearly plan starts with a free month.
 
 **Platforms:** iPhone.
 

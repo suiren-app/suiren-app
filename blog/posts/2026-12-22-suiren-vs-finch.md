@@ -75,7 +75,7 @@ And there's more on the way! We're working on bigger ways to share Suiren with f
 
 **Finch** runs on iPhone and Android. It's free, with an optional Finch Plus subscription.
 
-**Suiren** is on iPhone. It's free with 3 habits, each with its own koi, and Suiren+ gives you up to 15 koi. The yearly plan starts with a free week.
+**Suiren** is on iPhone. It's free with 3 habits, each with its own koi, and Suiren+ gives you up to 15 koi. The yearly plan starts with a free month.
 
 ## So which one is for you?
 
@@ -92,7 +92,7 @@ They share a cozy, kind spirit, but they work differently. Finch gives you one s
 
 ### Is Suiren free?
 
-Yes! Suiren is free on iPhone with up to 3 habits. Suiren+ gives you up to 15 koi, and the yearly plan starts with a free week.
+Yes! Suiren is free on iPhone with up to 3 habits. Suiren+ gives you up to 15 koi, and the yearly plan starts with a free month.
 
 ### Does Suiren punish missed days?
 

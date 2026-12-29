@@ -47,7 +47,7 @@ Want to chat in the meantime? Come say hi in the [Suiren community](/community/)
 
 ### Is Suiren free?
 
-Yes! Suiren is free on iPhone with up to 3 habits, each with its own koi. Suiren+ raises that to 15 koi, and the yearly plan starts with a free week.
+Yes! Suiren is free on iPhone with up to 3 habits, each with its own koi. Suiren+ raises that to 15 koi, and the yearly plan starts with a free month.
 
 ### What happens to my koi if I miss a day?
 

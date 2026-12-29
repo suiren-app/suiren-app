@@ -31,7 +31,7 @@ There are lots of these apps now, and they feel really different from each other
 
 **On a missed day:** you pick how strict each koi is. **Peaceful** means missed days never cost anything. **Normal** has real stakes but plenty of kindness, like a pond sitter for trips and a welcome-back grace period. **Hardcore** is for people who love a challenge.
 
-**Price:** free with 3 habits. Suiren+ gives you up to 15, and the yearly plan starts with a free week.
+**Price:** free with 3 habits. Suiren+ gives you up to 15, and the yearly plan starts with a free month.
 
 **Best for:** people who want to *see* each habit growing, and anyone who loves koi, gardens and a calm, cozy look.
 
