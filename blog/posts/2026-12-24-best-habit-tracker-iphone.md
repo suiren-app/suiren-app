@@ -44,7 +44,7 @@ Before the list, here's what we think matters most:
 - **It checks in for you.** Link a habit to Apple Health for steps, workouts, sleep or mindful minutes, and it checks itself in when you reach your goal.
 - **Little extras:** home screen widgets, a mood check-in, a journal, a calm meditation mode and a focus timer.
 
-**Price:** free with 3 habits. Suiren+ gives you up to 15, and the yearly plan starts with a free week.
+**Price:** free with 3 habits. Suiren+ gives you up to 15, and the yearly plan starts with a free month.
 
 **Best for:** anyone who wants habits to feel cozy and rewarding, not like a chore.
 
